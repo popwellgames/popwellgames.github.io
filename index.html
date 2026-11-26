@@ -3,36 +3,107 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Popwell Games</title>
-<meta name="description" content="Popwell Games makes relaxing puzzle games for Android.">
+<title>Popwell Games – relaxing puzzle games for Android</title>
+<meta name="description" content="Popwell Games is a small independent studio making relaxing puzzle games for Android. Our first game: Nut Garage, a 3D nut sort puzzle where every win builds a car.">
+<meta name="theme-color" content="#141821">
+<meta property="og:title" content="Popwell Games">
+<meta property="og:description" content="Relaxing puzzle games for Android. Meet Nut Garage, a 3D nut sort puzzle where every win builds a car.">
+<meta property="og:image" content="https://popwellgames.github.io/nut-garage/02-garage.webp">
 <link rel="icon" href="nut-garage/icon.png">
-<style>
-  :root { --bg: #1d2129; --card: #262b35; --text: #e8ebf0; --muted: #a9b0bd; --gold: #ffd23f; --line: #363c48; }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
-  h1 { margin: 0 0 4px; font-size: 32px; }
-  .tag { margin: 0 0 36px; color: var(--muted); }
-  .game { display: flex; gap: 18px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
-  .game img { width: 88px; height: 88px; border-radius: 18px; flex: none; }
-  .game h2 { margin: 0 0 4px; font-size: 21px; }
-  .game p { margin: 0 0 8px; color: var(--muted); }
-  a { color: var(--gold); }
-  footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
-</style>
+<link rel="preload" href="assets/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="nut" viewBox="0 0 100 100">
+      <polygon points="27,6 73,6 96,50 73,94 27,94 4,50" fill="currentColor"/>
+      <polygon points="4,50 96,50 73,94 27,94" fill="#000" opacity="0.14"/>
+      <polygon points="33,16 67,16 85,50 67,84 33,84 15,50" fill="#fff" opacity="0.16"/>
+      <circle cx="50" cy="50" r="20" fill="#141821"/>
+      <circle cx="50" cy="50" r="20" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="3"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="./"><svg style="color:#ffd23f"><use href="#nut"/></svg>Popwell Games</a>
+    <nav class="nav"><a href="#games">Games</a><a class="wide" href="#about">About</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
 <main>
-  <h1>Popwell Games</h1>
-  <p class="tag">Relaxing puzzle games for Android.</p>
-  <div class="game">
-    <img src="nut-garage/icon.png" alt="Nut Garage icon">
-    <div>
-      <h2>Nut Garage</h2>
-      <p>A 3D nut sort puzzle where every win builds a car.</p>
-      <a href="nut-garage/privacy.html">Privacy policy</a>
+  <div class="hero">
+    <svg class="nut n1" style="color:#ff4d5e" viewBox="0 0 100 100" aria-hidden="true"><use href="#nut"/></svg>
+    <svg class="nut n2" style="color:#ffd23f" viewBox="0 0 100 100" aria-hidden="true"><use href="#nut"/></svg>
+    <svg class="nut n3" style="color:#3d8bff" viewBox="0 0 100 100" aria-hidden="true"><use href="#nut"/></svg>
+    <svg class="nut n4" style="color:#8a5cff" viewBox="0 0 100 100" aria-hidden="true"><use href="#nut"/></svg>
+    <div class="wrap">
+      <h1>Relaxing puzzles,<br><span>made with care.</span></h1>
+      <p>Popwell Games is a small independent studio making calm, satisfying puzzle games for Android. No timers, no pressure: play at your own pace.</p>
+      <div class="cta">
+        <a class="btn gold" href="#games">Meet Nut Garage</a>
+        <a class="btn ghost" href="#contact">Contact us</a>
+      </div>
     </div>
   </div>
-  <footer>Contact: <a href="mailto:popwellgames@gmail.com">popwellgames@gmail.com</a> · © 2026 Popwell Games</footer>
+
+  <section id="games">
+    <div class="wrap">
+      <p class="label">Our games</p>
+      <div class="game">
+        <div>
+          <div class="game-head">
+            <img src="nut-garage/icon.png" alt="Nut Garage icon" width="78" height="78">
+            <div>
+              <h3>Nut Garage</h3>
+              <div class="sub">3D nut sort puzzle · Android</div>
+            </div>
+          </div>
+          <p>A relaxing 3D nut sort puzzle where every win builds a car. Sort the colourful nuts on real car parts, turn them to find hidden bolts, and fill your showroom with finished cars.</p>
+          <ul class="feats">
+            <li style="--c:#ff4d5e">1000 levels, each one checked to be solvable</li>
+            <li style="--c:#3d8bff">3D car parts you can turn, from a plate to a radiator</li>
+            <li style="--c:#ffd23f">12 cars to build, paint jobs and garage decor</li>
+            <li style="--c:#19c2b0">No timers, no lives, plays offline</li>
+          </ul>
+          <div class="links">
+            <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg><span>Coming soon<b>on Google Play</b></span></span>
+            <a href="nut-garage/privacy.html">Privacy policy</a>
+          </div>
+        </div>
+        <div class="shots">
+          <img src="nut-garage/01-sort.webp" alt="Sort the nuts: stack every colour on its own bolt" width="540" height="960" loading="lazy">
+          <img src="nut-garage/02-garage.webp" alt="Build cars: every win puts a new part on" width="540" height="960" loading="lazy">
+          <img src="nut-garage/03-turn.webp" alt="Turn 3D parts to find hidden bolts" width="540" height="960" loading="lazy">
+          <img src="nut-garage/04-tricky.webp" alt="Tricky twists: mystery nuts and locked bolts" width="540" height="960" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="padding-top:24px">
+    <div class="wrap two">
+      <div class="panel">
+        <p class="label">About</p>
+        <h3>Small studio, polished games</h3>
+        <p>We make games we would like to play ourselves: easy to pick up, pleasant to look at and kind to your time. Every level is tested before it ships.</p>
+      </div>
+      <div class="panel" id="contact">
+        <p class="label">Contact</p>
+        <h3>Questions, ideas or a bug?</h3>
+        <p>Write to <a href="mailto:popwellgames@gmail.com">popwellgames@gmail.com</a>. We read every message.</p>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Popwell Games</span>
+    <nav><a href="nut-garage/privacy.html">Nut Garage privacy policy</a><a href="mailto:popwellgames@gmail.com">popwellgames@gmail.com</a></nav>
+  </div>
+</footer>
 </body>
 </html>
