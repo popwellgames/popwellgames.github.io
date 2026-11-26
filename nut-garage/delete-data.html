@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nut Garage – Delete your data – Popwell Games</title>
+<meta name="description" content="How to delete your Nut Garage data: progress on your device, the Google Play Games saved game, and analytics, crash and ad data.">
+<meta name="theme-color" content="#141821">
+<link rel="icon" href="icon.png">
+<link rel="preload" href="../assets/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+  .steps { counter-reset: step; list-style: none; padding: 0; margin: 18px 0; display: grid; gap: 12px; }
+  .steps > li { counter-increment: step; position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px 16px 62px; margin: 0; }
+  .steps > li::before { content: counter(step); position: absolute; left: 16px; top: 14px; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--gold); color: #2a1d00; font-weight: 800; }
+  .steps b { color: var(--text); }
+  .mail { display: inline-block; margin-top: 6px; padding: 10px 16px; border-radius: 12px; background: #0f1218; border: 1px solid var(--line); font-weight: 800; }
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="../"><svg viewBox="0 0 100 100" style="color:#ffd23f" aria-hidden="true"><polygon points="27,6 73,6 96,50 73,94 27,94 4,50" fill="currentColor"/><polygon points="4,50 96,50 73,94 27,94" fill="#000" opacity="0.14"/><polygon points="33,16 67,16 85,50 67,84 33,84 15,50" fill="#fff" opacity="0.16"/><circle cx="50" cy="50" r="20" fill="#141821"/><circle cx="50" cy="50" r="20" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="3"/></svg>Popwell Games</a>
+    <nav class="nav"><a href="../#games">Games</a><a href="../#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main class="doc">
+  <div class="doc-head">
+    <img src="icon.png" alt="Nut Garage icon" width="72" height="72">
+    <div>
+      <h1>Nut Garage<br>Delete your data</h1>
+      <p>Popwell Games · Last updated November 26, 2026</p>
+    </div>
+  </div>
+
+  <p class="lead">Nut Garage has no accounts, so there is nothing to sign out of or close. Your data lives in three places; here is how to delete each one. More about what the game collects: <a href="privacy.html">privacy policy</a>.</p>
+
+  <h2 id="steps">How to delete your data</h2>
+  <ol class="steps">
+    <li><b>Progress and settings on your phone.</b> Open Android <b>Settings › Apps › Nut Garage › Storage › Clear storage</b> (or simply uninstall the game). This deletes your levels, coins, cars, purchases made in the game and settings from the device. If Android Backup is on, also remove the game's backup in <b>Settings › Google › Backup</b>, or it can come back on a reinstall.</li>
+    <li><b>Saved game in Google Play Games</b> (only if you used Play Games). Open the <b>Google Play Games</b> app, tap your profile picture, then <b>Settings › Delete Play Games account &amp; data</b>, and delete the data of <b>Nut Garage</b> under <i>Delete individual game data</i>.</li>
+    <li><b>Analytics, crash and ad data.</b> Email us from any address:
+      <br><a class="mail" href="mailto:popwellgames@gmail.com?subject=Delete%20my%20data%20%E2%80%93%20Nut%20Garage">popwellgames@gmail.com</a>
+      <br>Use the subject <b>“Delete my data – Nut Garage”</b>. We reply within 30 days and delete the data we can link to you. Because the game has no accounts, this data is tied only to random identifiers on your device; we may ask you for details that help us find it. You can also reset your advertising ID in your device settings (<b>Settings › Google › Ads</b>, or <b>Settings › Privacy › Ads</b>), which breaks the link between your device and earlier ad data.</li>
+  </ol>
+
+  <h2 id="what">What is deleted and what is kept</h2>
+  <div class="data">
+    <div class="row head"><span>Data</span><span>Deleted</span><span>Kept</span></div>
+    <div class="row"><b>Progress and settings</b><span data-k="Deleted">At once, by steps 1 and 2</span><span data-k="Kept">Nothing</span></div>
+    <div class="row"><b>Analytics events (Google Analytics for Firebase)</b><span data-k="Deleted">On request, within 30 days</span><span data-k="Kept">Otherwise deleted automatically after at most 14 months</span></div>
+    <div class="row"><b>Crash reports (Firebase Crashlytics)</b><span data-k="Deleted">On request, within 30 days</span><span data-k="Kept">Otherwise deleted automatically after 90 days</span></div>
+    <div class="row"><b>Ad data (Google AdMob)</b><span data-k="Deleted">Reset your advertising ID</span><span data-k="Kept">By Google under its own policies</span></div>
+    <div class="row"><b>Purchase records (Google Play)</b><span data-k="Deleted">Not by us</span><span data-k="Kept">Google Play keeps order records as the law requires; we hold no payment details</span></div>
+  </div>
+
+  <p class="note">Deleting your progress cannot be undone. Purchases of “No ads” are restored from Google Play when you reinstall the game with the same Google account.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Popwell Games</span>
+    <nav><a href="privacy.html">Privacy policy</a><a href="../">Home</a><a href="mailto:popwellgames@gmail.com">popwellgames@gmail.com</a></nav>
+  </div>
+</footer>
+</body>
+</html>
