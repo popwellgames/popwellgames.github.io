@@ -1,0 +1,12 @@
+{
+  "name": "popwell-site",
+  "private": true,
+  "description": "Popwell Games studio site (GitHub Pages). Tooling only: the site itself is static HTML.",
+  "type": "module",
+  "scripts": {
+    "check": "node tools/check.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.1"
+  }
+}

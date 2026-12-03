@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nut Garage – 3D nut sort puzzle – Popwell Games</title>
+<meta name="description" content="Nut Garage is a relaxing 3D nut sort puzzle for Android: every win bolts a new part onto your car. 1000 levels, 12 cars to build, no timers.">
+<meta name="theme-color" content="#0e1a33">
+<meta property="og:title" content="Nut Garage – sort nuts, build cars">
+<meta property="og:description" content="A relaxing 3D nut sort puzzle where every win builds a car. 1000 levels, 12 cars, no timers.">
+<meta property="og:image" content="https://popwellgames.github.io/nut-garage/02-garage.webp">
+<link rel="icon" href="icon.png">
+<link rel="preload" href="../assets/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>
+  // The roller door opens once per visit (on whichever page comes first).
+  try { if (sessionStorage.getItem('door')) document.documentElement.classList.add('door-open'); sessionStorage.setItem('door', '1'); } catch (e) {}
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="nut" viewBox="0 0 100 100">
+      <polygon points="27,6 73,6 96,50 73,94 27,94 4,50" fill="currentColor" stroke="#13213d" stroke-width="6" stroke-linejoin="round"/>
+      <polygon points="7,50 93,50 71,91 29,91" fill="#000" opacity="0.16"/>
+      <polygon points="33,16 67,16 85,50 67,84 33,84 15,50" fill="#fff" opacity="0.2"/>
+      <circle cx="50" cy="50" r="19" fill="#13213d"/>
+      <circle cx="50" cy="50" r="19" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="3"/>
+    </symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M11 18h2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><svg style="color:#ffd23f"><use href="#nut"/></svg>Popwell Games</a>
+    <nav class="nav"><a href="../index.html#games">Games</a><a class="wide" href="#play">How it plays</a><a class="wide" href="#cars">Cars</a><a class="nav-btn" href="../index.html#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero: the garage behind a roller door, like the game's loading screen. -->
+  <div class="hero">
+    <div class="door" aria-hidden="true"><span>Nut Garage</span></div>
+    <svg class="nut n1" style="color:#ff4d5e" viewBox="0 0 100 100" aria-hidden="true"><use href="#nut"/></svg>
+    <svg class="nut n2" style="color:#3d8bff" viewBox="0 0 100 100" aria-hidden="true"><use href="#nut"/></svg>
+    <svg class="nut n3" style="color:#8a5cff" viewBox="0 0 100 100" aria-hidden="true"><use href="#nut"/></svg>
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="ribbon"><span>Popwell Games presents</span></p>
+        <h1 class="cap"><span>Sort nuts.</span><span class="gold">Build cars.</span></h1>
+        <p class="pill-sub">Nut Garage · a relaxing 3D nut sort puzzle</p>
+        <p class="hero-lead">Every win bolts a new part onto the car on your lift. Finish it, and it drives out into your showroom. Then the next one rolls in.</p>
+        <div class="cta">
+          <a class="btn green" href="#play">How it plays</a>
+          <span class="store"><svg aria-hidden="true"><use href="#phone"/></svg><span>Coming soon<b>on Google Play</b></span></span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="screen"><img src="../assets/art/garage.webp" alt="Nut Garage: colourful nuts sorted on bolts in a garage, a red car on the lift" width="1280" height="714"></div>
+        <span class="hud hud-a"><img src="../assets/art/coin.webp" alt="" width="44" height="45"><b>1000</b> levels</span>
+        <span class="hud hud-b"><img src="../assets/art/wrench.webp" alt="" width="44" height="44"><b>12</b> cars</span>
+        <img class="sticker goldnut" src="../assets/art/goldnut.webp" alt="" width="120" height="120">
+      </div>
+    </div>
+  </div>
+
+  <div class="tape" aria-hidden="true">
+    <div class="tape-run">
+      <span>1000 levels</span><span>12 cars to build</span><span>No timers</span><span>No lives</span><span>Plays offline</span><span>Paint jobs</span><span>Garage decor</span>
+      <span>1000 levels</span><span>12 cars to build</span><span>No timers</span><span>No lives</span><span>Plays offline</span><span>Paint jobs</span><span>Garage decor</span>
+    </div>
+  </div>
+
+  <!-- How it plays: the game's level path. -->
+  <section id="play" class="steel">
+    <div class="wrap">
+      <h2 class="cap center">How it <span class="gold">plays</span></h2>
+      <p class="pill-sub center">Four steps, a thousand levels</p>
+      <ol class="path">
+        <li class="step" style="--node:#3caa2c;--node2:#9bf05a">
+          <span class="node">1</span>
+          <img src="../assets/art/bolt.webp" alt="" width="90" height="128">
+          <h3>Sort the nuts</h3>
+          <p>Tap a bolt, then another: the whole run of one colour hops over. Stack each colour on its own bolt.</p>
+        </li>
+        <li class="step" style="--node:#27477c;--node2:#5e8fd6">
+          <span class="node">2</span>
+          <img src="../assets/art/wrench.webp" alt="" width="128" height="128">
+          <h3>Earn wrenches</h3>
+          <p>Every win pays wrenches for car parts and coins for boosters and looks.</p>
+        </li>
+        <li class="step" style="--node:#7b2fd6;--node2:#b77bff">
+          <span class="node">3</span>
+          <img class="car" src="cars/muscle-primer.webp" alt="" width="320" height="142">
+          <h3>Install parts</h3>
+          <p>Frame, wheels, cabin, paint: put them on one by one and watch the car grow on the lift.</p>
+        </li>
+        <li class="step" style="--node:#b8730a;--node2:#ffd23f">
+          <span class="node">4</span>
+          <img class="car" src="cars/muscle.webp" alt="" width="320" height="142">
+          <h3>Fill the showroom</h3>
+          <p>A finished car drives into your showroom. Pick its paint job and start the next build.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Screenshots on the store's orange rays. -->
+  <section class="rays" aria-labelledby="look">
+    <div class="wrap">
+      <h2 class="cap center" id="look">Look inside the <span class="gold">garage</span></h2>
+      <div class="reel">
+        <img src="01-sort.webp" alt="Sort the nuts: stack every colour on its own bolt" width="540" height="960" loading="lazy">
+        <img src="02-garage.webp" alt="Build cars: every win puts a new part on" width="540" height="960" loading="lazy">
+        <img src="03-turn.webp" alt="Turn 3D parts to find hidden bolts" width="540" height="960" loading="lazy">
+        <img src="04-tricky.webp" alt="Tricky twists: mystery nuts and locked bolts" width="540" height="960" loading="lazy">
+        <img src="05-showroom.webp" alt="Your showroom of finished cars" width="540" height="960" loading="lazy">
+        <img src="06-paint.webp" alt="Paint jobs for every finished car" width="540" height="960" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- The showroom: 8 cars shown, 4 kept as silhouettes. -->
+  <section id="cars" class="showroom">
+    <div class="wrap">
+      <h2 class="cap center"><span class="gold">12 cars</span> to build</h2>
+      <p class="pill-sub center">From a city hatch to a future concept</p>
+      <div class="bays">
+        <figure class="bay"><img src="cars/hatch.webp" alt="" width="320" height="194" loading="lazy"><figcaption class="plate">City Hatch</figcaption></figure>
+        <figure class="bay"><img src="cars/pickup.webp" alt="" width="320" height="194" loading="lazy"><figcaption class="plate">Ranch Pickup</figcaption></figure>
+        <figure class="bay"><img src="cars/roadster.webp" alt="" width="320" height="194" loading="lazy"><figcaption class="plate">Sun Roadster</figcaption></figure>
+        <figure class="bay"><img src="cars/van.webp" alt="" width="320" height="194" loading="lazy"><figcaption class="plate">Delivery Van</figcaption></figure>
+        <figure class="bay"><img src="cars/muscle.webp" alt="" width="320" height="142" loading="lazy"><figcaption class="plate">V8 Muscle</figcaption></figure>
+        <figure class="bay"><img src="cars/suv.webp" alt="" width="320" height="194" loading="lazy"><figcaption class="plate">Trail SUV</figcaption></figure>
+        <figure class="bay"><img src="cars/rally.webp" alt="" width="320" height="194" loading="lazy"><figcaption class="plate">Rally Hatch</figcaption></figure>
+        <figure class="bay"><img src="cars/coupe.webp" alt="" width="320" height="194" loading="lazy"><figcaption class="plate">Retro Coupe</figcaption></figure>
+        <figure class="bay secret"><img src="cars/hotrod-ghost.webp" alt="" width="320" height="183" loading="lazy"><figcaption class="plate">? ? ?</figcaption></figure>
+        <figure class="bay secret"><img src="cars/buggy-ghost.webp" alt="" width="320" height="194" loading="lazy"><figcaption class="plate">? ? ?</figcaption></figure>
+        <figure class="bay secret"><img src="cars/supercar-ghost.webp" alt="" width="320" height="194" loading="lazy"><figcaption class="plate">? ? ?</figcaption></figure>
+        <figure class="bay secret"><img src="cars/concept-ghost.webp" alt="" width="320" height="140" loading="lazy"><figcaption class="plate">? ? ?</figcaption></figure>
+      </div>
+      <p class="bays-note">Four more wait under the covers. Keep building to see them.</p>
+    </div>
+  </section>
+
+  <!-- Get the game: store status, policy, contact. -->
+  <section id="get" class="night">
+    <div class="wrap">
+      <div class="pop get">
+        <p class="ribbon"><span>Coming soon</span></p>
+        <img class="get-icon" src="icon.png" alt="Nut Garage icon" width="96" height="96">
+        <h3>Nut Garage is almost ready</h3>
+        <p>The game is in testing and comes to Google Play soon. Questions or ideas? Write to <a href="mailto:popwellgames@gmail.com">popwellgames@gmail.com</a>.</p>
+        <div class="get-row">
+          <span class="store"><svg aria-hidden="true"><use href="#phone"/></svg><span>Coming soon<b>on Google Play</b></span></span>
+          <a href="privacy.html">Privacy policy</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Popwell Games</span>
+    <nav><a href="../index.html">All games</a><a href="privacy.html">Privacy policy</a><a href="delete-data.html">Delete your data</a><a href="mailto:popwellgames@gmail.com">popwellgames@gmail.com</a></nav>
+  </div>
+</footer>
+</body>
+</html>

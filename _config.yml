@@ -1,0 +1,11 @@
+# GitHub Pages builds this repository with Jekyll. The site is plain HTML; this list only keeps
+# the working files below off the public site (Jekyll 3 replaces its default list with this one).
+exclude:
+  - CLAUDE.md
+  - README.md
+  - tools
+  - package.json
+  - package-lock.json
+  - node_modules
+  - .check
+  - .gitignore
