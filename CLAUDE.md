@@ -18,7 +18,7 @@ listing or ad serving:
 | `/` | `index.html` | Play listing "Website", Play Games branding home page |
 
 A policy page changes when a game's SDKs change (ads, analytics, cloud save, billing): update its
-"Last updated" date. `app-ads.txt.txt` is a stray upload: safe to delete.
+"Last updated" date.
 
 ## Structure
 
