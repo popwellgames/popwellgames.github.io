@@ -39,6 +39,9 @@ _config.yml             keeps CLAUDE.md, tools, package.json, node_modules off t
 
 Pictures come from the game repos (Nut Garage: `public/art/`, `art/store/screenshots/en/`,
 `art/store/raw/`), converted to WebP with Pillow. Keep each under ~70 KB; the whole site is ~1 MB.
+The hero `assets/art/garage.webp` is Nut Garage's `art/raw/store-feature.jpg` (1376x768, the
+store banner's source) at 1280x714. When the game's store art changes, refresh all of it: hero,
+screenshots, `nut-garage/icon.png`, `nut-garage/feature.jpg`.
 
 ## Look: the games' own UI, not a web template
 
