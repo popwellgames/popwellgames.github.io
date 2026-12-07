@@ -30,7 +30,9 @@ assets/*.woff2, OFL-*   fonts (Lilita One, Nunito; SIL Open Font License, keep t
 nut-garage/             one folder per game = its URL
   index.html            the game page
   privacy.html, delete-data.html
-  01-sort.webp ...      store screenshots 540x960; cars/ car portraits from the game
+  01-build.webp ...     store screenshots 540x960 (the store's first six); cars/ car portraits from the game
+  feature.jpg           the store banner (1024x500), og:image of the home and game pages
+  icon.png              the store icon at 192 px (also the favicon)
 tools/check.mjs         the site check (below); not published
 _config.yml             keeps CLAUDE.md, tools, package.json, node_modules off the public site
 ```
