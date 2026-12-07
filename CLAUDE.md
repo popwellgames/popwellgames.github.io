@@ -61,7 +61,7 @@ blue panels, `--rim`, `--edge`, `--green1/2`, gold). Fonts: Lilita One for anyth
   `.night`. `.path` / `.step` / `.node` the level-path steps; `.reel` screenshots (scrolls
   sideways on phones); `.bays` / `.bay` / `.plate` car tiles (`.secret` = silhouette).
 - `.card` (`.wide` on the home page) game card with `.chip`, `.game-head`, `.feats` counters;
-  `.pop` popup panel with a ribbon; `.store` the "Coming soon on Google Play" badge.
+  `.pop` popup panel with a ribbon; `.store` the "Get it on Google Play" badge (a link to the store listing).
 - Policy pages use the plain `.doc` / `.toc` / `.data` / `.note` styles at the end of the file.
 
 ## Adding a game
@@ -73,7 +73,8 @@ blue panels, `--rim`, `--edge`, `--green1/2`, gold). Fonts: Lilita One for anyth
    its Play Console listing.
 3. A `.card.wide` on the home page; with two cards the grid shows two columns by itself.
 4. Only released or announced games: no prototypes on the site.
-5. After release: replace the "Coming soon" badges with the real store link.
+5. Once the store listing exists, the `.store` badges and the card's store button link to it
+   (Nut Garage: `https://play.google.com/store/apps/details?id=com.popwellgames.nutgarage`).
 
 ## Rules learned the hard way
 
